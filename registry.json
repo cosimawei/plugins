@@ -7,9 +7,9 @@
       "kind": "tool",
       "trust": "community",
       "channel": "alpha",
-      "version": "0.2.1",
-      "asset": "local.capture-shortcut-0.2.1.zip",
-      "sha256": "8eaca9e695b979e01bd0d0748cf3e2f117e13fb1c44854ee88fbfa8b8179a013",
+      "version": "0.2.2",
+      "asset": "local.capture-shortcut-0.2.2.zip",
+      "sha256": "796949f8caf76ebafa4116c4ca03643b3b87a893d833171e138aa23a55255aff",
       "tags": ["keyboard", "mouse", "input"],
       "changelog": {
         "zh-CN": "支持自定义释放快捷键和鼠标移出时释放。需要 Plugin API 1.2 和支持该功能的 Reims vGPU 运行时。",
