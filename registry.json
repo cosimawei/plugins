@@ -2,6 +2,21 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "local.capture-shortcut",
+      "repo": "cosimawei/reims-capture-shortcut",
+      "kind": "tool",
+      "trust": "community",
+      "channel": "alpha",
+      "version": "0.2.1",
+      "asset": "local.capture-shortcut-0.2.1.zip",
+      "sha256": "8eaca9e695b979e01bd0d0748cf3e2f117e13fb1c44854ee88fbfa8b8179a013",
+      "tags": ["keyboard", "mouse", "input"],
+      "changelog": {
+        "zh-CN": "支持自定义释放快捷键和鼠标移出时释放。需要 Plugin API 1.2 和支持该功能的 Reims vGPU 运行时。",
+        "en-US": "Adds a configurable input release shortcut and mouse-leave release. Requires Plugin API 1.2 and a compatible Reims vGPU runtime."
+      }
+    },
+    {
       "trust": "official",
       "id": "reims.agent",
       "kind": "tool",
